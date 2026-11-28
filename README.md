@@ -36,7 +36,7 @@ A responsive institutional/creative/professional page/application/service from c
 | Name | Role | Linkedin | GitHub |
 | :---: | :---: | :---: | :---: |
 | Alex Furukawa | - |  [![LinkedIn](https://custom-icon-badges.demolab.com/badge/%20-0A66C2?logo=linkedin-white&logoColor=fff)](linkedin.com/in/lexkawa/) | [![GitHub](https://img.shields.io/badge/%20-%23121011.svg?logo=github&logoColor=white)](https://github.com/dev-corvus/) |
-
+| Eliane Lunguinho | - | [![LinkedIn](https://custom-icon-badges.demolab.com/badge/%20-0A66C2?logo=linkedin-white&logoColor=fff)](https://www.linkedin.com/in/SEU-LINKEDIN/) | [![GitHub](https://img.shields.io/badge/%20-%23121011.svg?logo=github&logoColor=white)](https://github.com/ElianeLunguinho) |
 
 ## ![target logo](./assets/images/icons/target-icon.png) Overview & Objectives
 
