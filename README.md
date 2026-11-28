@@ -1,20 +1,20 @@
 <p align="center">
-  <a href="https://figma.com">
-    <img src="https://shields.io/badge/figma-link-purple?logo=figma&logoColor=white" alt="Figma" />
-  </a>
-  <a href="https://dev-corvus.github.io/portfolio">
-    <img src="https://img.shields.io/badge/github_pages-deploy-blue?logo=github&logoColor=white" alt="GitHub Pages" />
-  </a>
+  <a href="https://dev-corvus.github.io/grimorio-dev"><img src="https://img.shields.io/badge/github_pages-deploy-blue?logo=github&logoColor=white" alt="GitHub Pages" /></a>
 </p>
 
-<p align="center">
-  <a href="#">
-    <img src="https://shields.io/badge/HTML-%23E34F26.svg?logo=html5&logoColor=white" alt="HTML" />
-  </a>
-  <a href="#">
-    <img src="https://shields.io/badge/CSS-639?logo=css&logoColor=fff" alt="CSS" />
-  </a>
-</p>
+<div align="center">  
+  <img src="https://shields.io/badge/HTML-%23E34F26.svg?logo=html5&logoColor=fff" alt="HTML" />
+  <img src="https://shields.io/badge/CSS-639?logo=css&logoColor=fff" alt="CSS" />
+  <img src="https://img.shields.io/badge/JavaScript-yellow?logo=javascript&logoColor=fff" />
+</div>
+
+<div align="center">
+  <img src="./assets/images/icons/1000devs-logo.png" alt="1000 devs" height="50" valign="middle">
+<div>
+
+<div align="center">
+  <a href="https://www.jnj.com/"><img src="./assets/images/icons/j&j-logo.png" alt="Johnson & Johnson (J&J)" height="26" valign="middle" /></a>&nbsp;&nbsp;<a href="https://www.einstein.br/"><img src="./assets/images/icons/einstein-logo.png" alt="Hospital Israelita Albert Einstein" height="26" valign="middle" /></a>&nbsp;&nbsp;<a href="https://soulcode.com/"><img src="./assets/images/icons/soulcode-logo.png" alt="SoulCode Academy" height="26" valign="middle" /></a>
+</div>
 
 # ![project logo](./assets/images/icons/logo.png) Project Name
 A responsive institutional/creative/professional page/application/service from company/portfolio to showcase a this and that, developed as part of the [program](link).
